@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<ruleset name="ESIDCM Plugin Standard">
+  <description>Basic PHPCS config for ESIDCM plugin.</description>
+  <file>esidcm-components-manager.php</file>
+  <arg name="extensions" value="php"/>
+  <arg value="p"/>
+  <rule ref="PSR12"/>
+</ruleset>

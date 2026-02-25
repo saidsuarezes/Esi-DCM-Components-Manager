@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 2,
+  "name": "esidcm/components",
+  "version": "0.5.1",
+  "title": "ESIDCM Component",
+  "category": "widgets",
+  "icon": "screenoptions",
+  "description": "Renderiza un componente del repositorio local del tema con props dinámicas.",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "componentName": {
+      "type": "string",
+      "default": ""
+    },
+    "props": {
+      "type": "object",
+      "default": {}
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "esidcm/esidcm-components-manager",
+  "description": "WordPress plugin for ESIDCM component management and rendering.",
+  "type": "wordpress-plugin",
+  "license": "MIT",
+  "require-dev": {
+    "squizlabs/php_codesniffer": "^3.10"
+  },
+  "scripts": {
+    "lint:php": "find . -name '*.php' -print0 | xargs -0 -n1 php -l",
+    "lint:phpcs": "phpcs"
+  }
+}
